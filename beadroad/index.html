@@ -51,7 +51,7 @@
 <li>Oyun ilerlemen cihazında ve (açıksa) kendi iCloud hesabında saklanır.</li>
 <li>Satın almaları Apple yürütür. Kart bilgilerin bize gelmez.</li>
 <li>Oyunda isteğe bağlı ödüllü reklamlar vardır. Reklamları Unity LevelPlay gösterir.</li>
-<li>Oyunu iyileştirmek için Unity Analytics ile kimliğini belirtmeyen oyun olayları toplanır.</li>
+<li>Oyun içi istatistikler (Unity Analytics) yalnızca iOS'un izleme izni penceresinde izin verirsen toplanır.</li>
 </ul>
 
 <h2>Cihazında ve iCloud'da saklananlar</h2>
@@ -66,7 +66,7 @@
 <li><strong>Reklam tanımlayıcısı (IDFA)</strong> yalnızca iOS'un "Uygulamanın izlemesine izin ver" penceresinde izin verirsen okunur. İzin vermezsen reklamlar kişiselleştirilmeden gösterilir. Bu izni istediğin zaman iPhone Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme'den değiştirebilirsin.</li>
 <li>Unity'nin gizlilik politikası: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
 </ul>
-<p><strong>Analitik – Unity Analytics (Unity Technologies).</strong> Oyunu iyileştirmek için oyun içi olayları (seviye başladı/kazanıldı/kaybedildi, oyun süresi, reklam izlendi, satın alma yapıldı, etkinliğe katılım) ve cihaz modeli, işletim sistemi, dil, ülke gibi genel bilgileri, Unity'nin oyuna özel rastgele bir kullanıcı kimliğiyle toplarız. Bu bilgiler adınla, e-postanla ya da reklam kimliğinle ilişkilendirilmez ve izleme amacıyla kullanılmaz.</p>
+<p><strong>Analitik – Unity Analytics (Unity Technologies).</strong> Yalnızca iOS'un "Uygulamanın izlemesine izin ver" penceresinde <strong>izin verirsen</strong>, oyunu iyileştirmek için oyun içi olayları (seviye başladı/kazanıldı/kaybedildi, oyun süresi, reklam izlendi, satın alma yapıldı, etkinliğe katılım) ve cihaz modeli, işletim sistemi, dil, yaklaşık konum (ülke) gibi genel bilgileri toplarız. Bu bilgiler Unity'nin oyuna özel bir kullanıcı kimliği ve Apple'ın uygulama sağlayıcısına özel cihaz kimliği (IDFV) ile ilişkilendirilir. Unity, cihaz kimliğini ve satın alma geçmişini Apple'a "izleme" kapsamında bildirdiği için bu veriler yalnızca izninle toplanır. İzin vermezsen ya da izni sonradan iPhone Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme'den kapatırsan analitik verisi gönderilmez. Adın, e-postan ya da telefon numaran toplanmaz.</p>
 
 <h2>Bilgileri ne için kullanıyoruz</h2>
 <p>Oyunu çalıştırmak, ilerlemeni saklamak, satın aldığın ödülleri vermek, ödüllü reklamları göstermek ve oyunu iyileştirmek için. Bilgilerini satmayız.</p>
@@ -76,7 +76,7 @@
 
 <h2>Haklarına ve seçimlerine ilişkin</h2>
 <ul>
-<li>Reklam izlemesini iOS ayarlarından kapatabilirsin.</li>
+<li>İzlemeyi (reklam ve analitik) iOS ayarlarından kapatabilirsin.</li>
 <li>Oyunu silmek cihazdaki oyun verilerini siler. iCloud yedeğini iPhone Ayarlar &gt; [adın] &gt; iCloud &gt; Hesap Depolama alanından silebilirsin.</li>
 <li>Bulunduğun yere göre (ör. KVKK, GDPR) verilerine erişme, düzeltme ya da silme isteme hakkın olabilir. Talepler için <a href="mailto:umeuraz@gmail.com">umeuraz@gmail.com</a>.</li>
 </ul>
@@ -100,7 +100,7 @@
 <li>Your progress is stored on your device and, if enabled, in your own iCloud account.</li>
 <li>Purchases are handled by Apple; we never receive your card details.</li>
 <li>The Game shows optional rewarded ads served by Unity LevelPlay.</li>
-<li>Non-identifying game events are collected with Unity Analytics to improve the Game.</li>
+<li>In-game analytics (Unity Analytics) are collected only if you allow tracking in the iOS prompt.</li>
 </ul>
 
 <h2>On your device and iCloud</h2>
@@ -115,7 +115,7 @@
 <li>The <strong>advertising identifier (IDFA)</strong> is read only if you allow tracking in the iOS prompt; otherwise ads are not personalized. You can change this anytime in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
 <li>Unity's privacy policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
 </ul>
-<p><strong>Analytics – Unity Analytics (Unity Technologies).</strong> To improve the Game we collect in-game events (level start/win/lose, play time, ad watched, purchase made, event participation) and general device information (model, OS, language, country) under a random, game-specific user ID. This is not linked to your name, email or advertising identifier and is not used for tracking.</p>
+<p><strong>Analytics – Unity Analytics (Unity Technologies).</strong> Only if you <strong>allow tracking</strong> in the iOS "Allow App to Track" prompt, we collect in-game events (level start/win/lose, play time, ad watched, purchase made, event participation) and general device information (model, OS, language, approximate location at country level) to improve the Game. This data is linked to a Unity game-specific user ID and Apple's identifier for vendor (IDFV). Because Unity declares the device ID and purchase history to Apple as "tracking", this data is collected only with your permission. If you do not allow it, or later turn it off in Settings &gt; Privacy &amp; Security &gt; Tracking, no analytics data is sent. Your name, email and phone number are never collected.</p>
 
 <h2>How we use information</h2>
 <p>To run the Game, keep your progress, deliver purchases, show rewarded ads and improve the Game. We do not sell your information.</p>
@@ -125,7 +125,7 @@
 
 <h2>Your choices and rights</h2>
 <ul>
-<li>Turn off ad tracking in iOS Settings.</li>
+<li>Turn off tracking (ads and analytics) in iOS Settings.</li>
 <li>Deleting the Game deletes on-device data; iCloud backups can be removed in Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage.</li>
 <li>Depending on where you live (e.g. GDPR, KVKK), you may have rights to access, correct or delete data: <a href="mailto:umeuraz@gmail.com">umeuraz@gmail.com</a>.</li>
 </ul>
